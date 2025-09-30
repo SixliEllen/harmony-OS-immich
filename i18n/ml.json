@@ -27,6 +27,8 @@
   "add_to_album": "ആല്‍ബത്തിലേക്ക് ചേര്‍ക്കുക",
   "add_to_album_bottom_sheet_added": "{album} - ലേക്ക് ചേര്‍ത്തു",
   "add_to_album_bottom_sheet_already_exists": "{album} ആൽബത്തിൽ ഇപ്പോള്‍ തന്നെ ഉണ്ട്",
+  "add_to_album_bottom_sheet_some_local_assets": "ചില പ്രാദേശിക വസ്തുക്കൾ ആൽബത്തിൽ ചേർക്കാൻ കഴിഞ്ഞില്ല",
+  "add_to_album_toggle": "{album}-ലെ തിരഞ്ഞെടുപ്പ് ടോഗിൾ ചെയ്യുക",
   "add_to_albums": "ആൽബങ്ങളിൽ ചേർക്കുക",
   "add_to_albums_count": "ആൽബങ്ങളിൽ ചേർക്കുക ({count})",
   "add_to_shared_album": "പങ്കിട്ട ആൽബത്തിലേക്ക് ചേർക്കുക",
